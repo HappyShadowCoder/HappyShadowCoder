@@ -1,40 +1,26 @@
-<div align="center">
-
-# Swastiek Kala
-
-**AI Systems & Full-Stack Engineer**
-
-Building reliable **LLM infrastructure**, **agentic workflows**, and **AI-powered full-stack & geospatial tools**.  
-Drawn to clean architecture, practical systems design, and shipping software that works end to end.
-
-<br />
+# 👋 Hi there, I'm Swastiek Kala!
 
 <p>
-  <img src="https://img.shields.io/badge/LLM%20Systems-1D4ED8?style=for-the-badge" alt="LLM Systems" />
-  <img src="https://img.shields.io/badge/RAG%20Pipelines-4F46E5?style=for-the-badge" alt="RAG Pipelines" />
-  <img src="https://img.shields.io/badge/Agent%20Orchestration-7C3AED?style=for-the-badge" alt="Agent Orchestration" />
-  <img src="https://img.shields.io/badge/Full--Stack-0891B2?style=for-the-badge" alt="Full-Stack" />
-  <img src="https://img.shields.io/badge/Geospatial%20AI-059669?style=for-the-badge" alt="Geospatial AI" />
+  <img src="https://komarev.com/ghpvc/?username=HappyShadowCoder&color=ef4444&style=flat-square&label=Profile+views" alt="Profile views" />
+  <a href="https://github.com/HappyShadowCoder?tab=followers"><img src="https://img.shields.io/github/followers/HappyShadowCoder?label=Follow&style=social" alt="GitHub Followers" /></a>
+  <a href="https://www.linkedin.com/in/swastiekkala/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/SwastiekKala"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:swastiekkala@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-</div>
+### 👨‍💻 About Me
+
+- 💡 I build **LLM systems**, **RAG pipelines**, and **agentic workflows** alongside full-stack and geospatial tools.
+- 🔭 Currently focused on multi-LLM routing infrastructure, semantic search, and reliable backend systems.
+- 🌱 Continuously learning more about agent orchestration, local offline inference, vector search optimization, and spatiotemporal ML.
+- 💬 Feel free to reach out for collaborations, discussions on AI systems & backend engineering, or interesting ideas!
+- 📫 You can email me at [swastiekkala@gmail.com](mailto:swastiekkala@gmail.com), or connect on [LinkedIn](https://www.linkedin.com/in/swastiekkala/) and [X](https://x.com/SwastiekKala). I'll try to respond as soon as possible!
 
 <br />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### What I Build
-
-- **LLM & RAG Systems** — Hybrid keyword + semantic retrieval, multi-provider routing with failover, semantic caching, and local offline inference.
-- **Agent Orchestration** — Stateful multi-agent graphs, human-in-the-loop checkpoints, sandboxed execution, and streaming dashboards.
-- **Full-Stack Backends** — High-throughput APIs, async worker queues, real-time event streaming, rate limiting, and observability.
-- **ML & Geospatial Tooling** — Spatiotemporal deep learning (ConvLSTM), raster/vector pipelines (GDAL), and interactive mapping interfaces.
-
-<br />
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### Tech Stack
+### 🛠️ Tech Stack
 
 #### Languages
 <p>
@@ -75,7 +61,7 @@ Drawn to clean architecture, practical systems design, and shipping software tha
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-### GitHub Activity
+### 📊 GitHub Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=HappyShadowCoder&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=818cf8&text_color=cbd5e1&ring_color=3b82f6" alt="GitHub Stats" />
@@ -91,5 +77,5 @@ Drawn to clean architecture, practical systems design, and shipping software tha
 <br />
 
 <div align="center">
-  <sub>Focused on reliable AI systems, clean architecture, and practical engineering.</sub>
+  <sub>Thanks for stopping by! ✨</sub>
 </div>
