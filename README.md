@@ -1,14 +1,22 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Swastiek Kala — AI Systems & Full-Stack Engineering" width="100%" />
-</div>
+
+# Swastiek Kala
+
+**AI Systems & Full-Stack Engineer**
+
+Building reliable **LLM infrastructure**, **agentic workflows**, and **AI-powered full-stack & geospatial tools**.  
+Drawn to clean architecture, practical systems design, and shipping software that works end to end.
 
 <br />
 
-<div align="center">
-  <p>
-    Building reliable <b>LLM infrastructure</b>, <b>agentic workflows</b>, and <b>AI-powered full-stack &amp; geospatial tools</b>.<br />
-    Drawn to clean architecture, practical systems design, and shipping software that works end to end.
-  </p>
+<p>
+  <img src="https://img.shields.io/badge/LLM%20Systems-1D4ED8?style=for-the-badge" alt="LLM Systems" />
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-4F46E5?style=for-the-badge" alt="RAG Pipelines" />
+  <img src="https://img.shields.io/badge/Agent%20Orchestration-7C3AED?style=for-the-badge" alt="Agent Orchestration" />
+  <img src="https://img.shields.io/badge/Full--Stack-0891B2?style=for-the-badge" alt="Full-Stack" />
+  <img src="https://img.shields.io/badge/Geospatial%20AI-059669?style=for-the-badge" alt="Geospatial AI" />
+</p>
+
 </div>
 
 <br />
