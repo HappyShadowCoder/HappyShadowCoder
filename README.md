@@ -4,58 +4,83 @@
 
 <br />
 
-Third-year **B.Tech CSE (Data Science)** student focused on **production-style LLM systems**: RAG pipelines, multi-LLM routing and fallback infrastructure, agent orchestration, and AI-assisted geospatial tooling. Completed two defence-tech internships building real-time operational dashboards, agentic PostgreSQL RAG systems, and ConvLSTM forecasting workflows.
+<div align="center">
+  <p>
+    Building reliable <b>LLM infrastructure</b>, <b>agentic workflows</b>, and <b>AI-powered full-stack &amp; geospatial tools</b>.<br />
+    Drawn to clean architecture, practical systems design, and shipping software that works end to end.
+  </p>
+</div>
 
----
+<br />
 
-### Selected Projects
+<img src="assets/divider.svg" width="100%" alt="" />
 
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| **[LLM Gateway with Fallback Routing](https://github.com/HappyShadowCoder/llm-gateway-fallback-router)** | OpenAI-compatible proxy with Redis-backed circuit-breaker failover (`OpenAI → Gemini → Ollama`) and atomic per-team rate limits/budget reservations via Lua scripts. Served **750/750** requests at 50 req/s through a simulated outage. | `FastAPI` `Redis` `PostgreSQL` `Prometheus` `Grafana` |
-| **[DiffGate — Agent Orchestration](https://github.com/HappyShadowCoder/agent-orchestration-system)** | Parallel security, performance/style, and test-runner PR review agents in LangGraph with checkpointed human-in-the-loop pause/resume, hardened Docker test sandbox, SSE live dashboard, and inline GitHub review posting. | `LangGraph` `FastAPI` `Celery` `Redis` `React` `Docker` |
-| **[DocuMind — AI Document Manager](https://github.com/HappyShadowCoder/DocuMind-AI-Document-Manager)** | Full-stack PDF management & RAG platform with hybrid keyword + `pgvector` semantic search, Tesseract OCR, semantic caching, auth-gated DB blob storage, and BYOK chat across Ollama, OpenAI, Gemini, and Claude. | `Next.js` `TypeScript` `PostgreSQL` `pgvector` `Prisma` |
-| **[SAST + LLM Review Engine](https://github.com/HappyShadowCoder/sast-llm-review-engine)** | AST-aware code review combining Tree-sitter, Semgrep SAST, and cross-file LLM analysis with remediation PR workflows. | `Python` `FastAPI` `Tree-sitter` `Semgrep` `Next.js` |
-| **[Semantic Document RAG](https://github.com/HappyShadowCoder/semantic-document-rag)** | Offline-capable PDF Q&A chatbot with page-level source citations, local `nomic-embed-text` embeddings, Qdrant vector search, and automatic `OpenAI → Gemini → Ollama` fallback routing. | `LangChain` `Qdrant` `Streamlit` `Docker` `Ollama` |
+### What I Build
 
----
+- **LLM & RAG Systems** — Hybrid keyword + semantic retrieval, multi-provider routing with failover, semantic caching, and local offline inference.
+- **Agent Orchestration** — Stateful multi-agent graphs, human-in-the-loop checkpoints, sandboxed execution, and streaming dashboards.
+- **Full-Stack Backends** — High-throughput APIs, async worker queues, real-time event streaming, rate limiting, and observability.
+- **ML & Geospatial Tooling** — Spatiotemporal deep learning (ConvLSTM), raster/vector pipelines (GDAL), and interactive mapping interfaces.
 
-### Experience
+<br />
 
-**Software Engineer Intern · Knowledge Spatial** `Aug 2026 – Dec 2026`
-- Engineered AI-driven features for **Military Planning Tools**, integrating spatial intelligence, mapping workflows, and automated operational planning.
-- Architected geospatial data pipelines with **GDAL 3** to convert, reproject, and translate raster/vector formats for downstream analytics and document workflows.
+<img src="assets/divider.svg" width="100%" alt="" />
 
-**Full-Stack & AI/ML Intern · WARDEC, HQ ARTRAC (Ministry of Defence)** `May 2026 – Aug 2026`
-- Deployed production-grade RAG pipelines with vector embeddings using **pgEdge Agentic AI Toolkit** on PostgreSQL for context-aware semantic search across the simulation backend.
-- Built an AI weather intelligence system using **ConvLSTM** deep learning and geospatial analysis for location-specific operational forecasts.
-- Integrated local LLMs (**Ollama**) to streamline data querying workflows.
-- Engineered a real-time **Svelte / TypeScript** operational dashboard for tracking force structures (ORBAT), boundaries, and ISR assets, with a state-driven timeline for distributed simulation sync.
-- Built Python GIS pipelines on dynamic DEM rasters for **Least Cost Path** routing and **VLOS/LOS** analysis.
+### Tech Stack
 
----
+#### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,postgres&theme=dark" alt="Python, TypeScript, JavaScript, Java, SQL" />
+</p>
 
-### Technical Stack
+#### Web, Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,react,svelte,nodejs,flask,prisma,redis,mongodb,mysql&theme=dark" alt="FastAPI, Next.js, React, Svelte, Node.js, Flask, Prisma, Redis, MongoDB, MySQL" />
+</p>
 
-| Domain | Technologies |
-| :--- | :--- |
-| **GenAI & LLM Systems** | RAG, LangChain (LCEL), LangGraph, Qdrant, pgvector, pgEdge AI Toolkit, Sentence Transformers, OpenAI API, Gemini API, Anthropic API, Ollama |
-| **ML & Data** | ConvLSTM, NLP, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn |
-| **Languages** | Python, TypeScript, JavaScript, Java, SQL |
-| **Backend & Web** | FastAPI, Celery, Next.js, React, Svelte, Node.js, Flask, Prisma |
-| **Databases & Caching** | PostgreSQL, Redis, Qdrant, MongoDB, MySQL |
-| **Geospatial & Infra** | GDAL 3, GIS, Docker, Prometheus, Grafana, Git, GitHub, Vercel, Render, Neon |
+#### DevOps, Observability & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,prometheus,grafana,vercel&theme=dark" alt="Docker, Git, GitHub, Prometheus, Grafana, Vercel" />
+</p>
 
----
+#### GenAI, ML & Geospatial
+<p>
+  <img src="https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=langchain&logoColor=22C55E" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-0D1117?style=flat-square&logo=langchain&logoColor=60A5FA" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/OpenAI-0D1117?style=flat-square&logo=openai&logoColor=FFFFFF" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-0D1117?style=flat-square&logo=googlegemini&logoColor=4285F4" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Anthropic-0D1117?style=flat-square&logo=anthropic&logoColor=D97757" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=FFFFFF" alt="Ollama" />
+  <img src="https://img.shields.io/badge/pgvector-0D1117?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="pgvector" />
+  <img src="https://img.shields.io/badge/Qdrant-0D1117?style=flat-square&logoColor=DC2626" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Celery-0D1117?style=flat-square&logo=celery&logoColor=86EFAC" alt="Celery" />
+  <img src="https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F97316" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=A78BFA" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+  <img src="https://img.shields.io/badge/ConvLSTM-0D1117?style=flat-square&logoColor=818CF8" alt="ConvLSTM" />
+  <img src="https://img.shields.io/badge/GDAL_3-0D1117?style=flat-square&logoColor=34D399" alt="GDAL 3" />
+  <img src="https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=FFFFFF" alt="Render" />
+  <img src="https://img.shields.io/badge/Neon-0D1117?style=flat-square&logoColor=00E599" alt="Neon" />
+</p>
 
-### Credentials & Education
+<br />
 
-- **Internship Certificate** — Wargaming Development Centre (WARDEC), HQ ARTRAC, Ministry of Defence
-- **NPTEL Programming in Java** — Elite + Gold
-- **B.Tech, Computer Science & Engineering (Data Science)** — Manipal University Jaipur (`2024 – 2028`, CGPA: `8.52 / 10.0`)  
-  *Coursework: Data Structures & Algorithms, Machine Learning, Statistics, Database Systems*
+<img src="assets/divider.svg" width="100%" alt="" />
 
----
+### GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HappyShadowCoder&show_icons=true&hide_border=true&bg_color=0d1117&title_color=60a5fa&icon_color=818cf8&text_color=cbd5e1&ring_color=3b82f6" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HappyShadowCoder&layout=compact&hide_border=true&bg_color=0d1117&title_color=60a5fa&text_color=cbd5e1" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=HappyShadowCoder&hide_border=true&background=0d1117&stroke=1e293b&ring=3b82f6&fire=60a5fa&currStreakLabel=93c5fd&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b" alt="GitHub Streak" />
+</div>
+
+<br />
 
 <div align="center">
   <sub>Focused on reliable AI systems, clean architecture, and practical engineering.</sub>
